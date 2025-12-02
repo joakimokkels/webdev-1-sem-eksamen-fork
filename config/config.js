@@ -2,24 +2,24 @@ require('dotenv').config();
 
 module.exports = {
   development: {
-    username: process.env.DB_USER || "root",
-    password: process.env.DB_PASSWORD || "root",
-    database: process.env.DB_TESTNAME || "database_development",
-    host: process.env.DB_HOST || "localhost",
-    dialect: process.env.DB_DIALECT || "mysql"
+    username: "root",
+    password: "root",
+    database: "webdeveksamen",
+    host: "localhost",
+    dialect: "mysql"
   },
   test: {
     username: "root",
-    password: null,
-    database: "database_test",
-    host: "127.0.0.1",
+    password: "root",
+    database: "webdeveksamen",
+    host: "localhost",
     dialect: "mysql"
   },
   production: {
-    username: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME,
-    host: process.env.DB_HOST,
+    username: "root",
+    password: "root",
+    database: "webdeveksamen",
+    host: "localhost",
     dialect: "mysql"
   }
 };
